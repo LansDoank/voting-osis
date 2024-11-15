@@ -42,8 +42,20 @@ Pergi Ke halaman
 
 lalu ke tabel kandidat 
 
-jika kode masih <!-- <p></p> maka ubah menjadi <p class="text-left"></p><br> -->
+jika kode masih <p></p> maka ubah menjadi <p class="text-left"></p><br>
 
 akan tetapi
 
-jika kode masih <!-- <p></p><ol><li></li></ol> ubah menjadi <p></p><ol class="text-left"><li></li><br></ol> -->
+jika kode masih <p></p><ol><li></li></ol> ubah menjadi <p></p><ol class="text-left"><li></li><br></ol>
+
+# Membuat Akun
+
+- untuk membuat akan pemilih dengan cepat buka file excel rumus
+- lalu buka file templat
+- kemudia bikin upload file ke halaman data pemilih pada admin
+- kemudia import file excel
+- di sarankan satu setiap angkatan di upload sekaligus jadi total nya 3x upload
+
+# Mengetahui Id klass
+
+untuk mengetahui id class buka file excel id klas

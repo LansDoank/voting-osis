@@ -42,8 +42,8 @@ Pergi Ke halaman
 
 lalu ke tabel kandidat 
 
-jika kode masih <p></p> maka ubah menjadi <p class="text-left"></p><br>
+jika kode masih ##<p></p> maka ubah menjadi <p class="text-left"></p><br>##
 
 akan tetapi
 
-jika kode masih <p></p><ol><li></li></ol> ubah menjadi <p></p><ol class="text-left"><li></li><br></ol>
+jika kode masih ##<p></p><ol><li></li></ol> ubah menjadi <p></p><ol class="text-left"><li></li><br></ol>##
